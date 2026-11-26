@@ -18,11 +18,11 @@ const SKILLS = {
   "Ferramentas": ["Git/GitHub", "Scrum/Kanban","Docker"]
 
 };
-//const PROJECTS = [
-//  { title: "Sistema de Tarefas", desc: "Aplicação para gerenciar tarefas com filtros e persistência local.", tags: ["JavaScript", "CSS"], repo: "https://github.com/seu-usuario/projeto-1", demo: "" },
+const PROJECTS = [
+  { title: "Dashboard com Streamlit", desc: "Este projeto consiste em uma análise exploratória de dados aplicada a um conjunto fictício de informações sobre saúde mental.", tags: ["Python", "Streamlit"], repo: "https://yappdzez4acfrauznhxqywz.streamlit.app/", demo: "" },
 //  { title: "API de Cadastro", desc: "API REST com validação de dados e documentação dos endpoints.", tags: ["Node.js", "SQL"], repo: "https://github.com/seu-usuario/projeto-2", demo: "" },
 //  { title: "Landing Page Responsiva", desc: "Página mobile-first com foco em acessibilidade e performance.", tags: ["HTML", "CSS"], repo: "https://github.com/seu-usuario/projeto-3", demo: "" }
-//];
+];
  
 /* ========== 3. UTILITÁRIOS SEGUROS ========== */
 // Sempre textContent (nunca innerHTML) para evitar XSS.
